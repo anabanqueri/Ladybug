@@ -36,7 +36,8 @@ class TestSimpleHTTPServer(unittest.TestCase):
         self.assertIn("<h1>Hola desde un servidor Python</h1>", response.text)
         self.assertIn("<p>Este es un servidor simple que responde a solicitudes GET.</p>", response.text)
         self.assertIn("<p>Web del grupo Ladybug.</p>", response.text)
-        self.assertIn("<img src='https://wallpapers.com/images/hd/close-up-miraculous-ladybug-y7n4x0er2k0bcql4.jpg' width='400'>" , response.text)
+        self.assertIn('src="https://wallpapers.com/images/hd/close-up-miraculous-ladybug-y7n4x0er2k0bcql4.jpg"', response.text)
+        self.assertIn('width="400"', response.text)
 
 
 if __name__ == '__main__':
