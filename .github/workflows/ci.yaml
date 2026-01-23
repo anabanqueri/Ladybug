@@ -32,7 +32,8 @@ jobs:
       
     - name: Generar informe de cobertura xml  
       run: | 
-        python -m coverage xml - name: Enviar reporte 
+        python -m coverage xml 
+    - name: Enviar reporte 
       uses: codacy/codacy-coverage-reporter-action@v1 
       with: 
         project-token: ${{ secrets.CODACY_PROJECT_TOKEN }} 
